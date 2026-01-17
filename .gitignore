@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+.env/
+
+# Flask
+instance/
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
